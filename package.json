@@ -1,0 +1,30 @@
+{
+  "name": "personal-finance-tracker",
+  "version": "1.0.0",
+  "description": "A modern Personal Finance Tracker built with React and Tailwind CSS",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 3000 -o",
+    "dev": "npx http-server . -p 3000 -o",
+    "build": "echo 'Static build - no build process needed'",
+    "deploy": "netlify deploy --prod --dir ."
+  },
+  "keywords": [
+    "finance",
+    "tracker",
+    "react",
+    "tailwind",
+    "javascript",
+    "portfolio"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/personal-finance-tracker"
+  },
+  "homepage": "https://yourusername.github.io/personal-finance-tracker"
+}
